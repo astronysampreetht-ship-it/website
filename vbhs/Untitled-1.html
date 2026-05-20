@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Application Form</title>
+
+</head>
+
+<body>
+
+<h1>Student Application Form</h1><br>
+
+<form id="appForm">
+
+    <input type="text"
+    id="student"
+    placeholder="Student Name"
+    required><br><br>
+
+    <input type="text"
+    id="father"
+    placeholder="Father Name"
+    required><br><br>
+
+    <input type="number"
+    id="age"
+    placeholder="Age"
+    required><br><br>
+
+    <input type="text"
+    id="class"
+    placeholder="Class"
+    required><br><br>
+
+    <button type="submit">
+        Submit
+    </button>
+
+</form>
+
+<br><br>
+
+<h2>Submitted Details</h2>
+
+<div id="output"></div>
+
+<script>
+
+document.getElementById("appForm").addEventListener("submit", function(event){
+
+    event.preventDefault();
+
+    let student =
+    document.getElementById("student").value;
+
+    let father =
+    document.getElementById("father").value;
+
+    let age =
+    document.getElementById("age").value;
+
+    let studentClass =
+    document.getElementById("class").value;
+
+    document.getElementById("output").innerHTML = `
+
+        <h3>Application Submitted Successfully</h3>
+
+        <p><b>Student Name:</b> ${student}</p>
+
+        <p><b>Father Name:</b> ${father}</p>
+
+        <p><b>Age:</b> ${age}</p>
+
+        <p><b>Class:</b> ${studentClass}</p>
+
+    `;
+
+});
+
+</script>
+
+</body>
+
+</html>
